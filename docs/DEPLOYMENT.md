@@ -12,17 +12,17 @@ was and why it is gone.
 | Piece | Where it is declared |
 |---|---|
 | The FIFO queue, its dead-letter queue, the function, the event source mapping and its concurrency ceiling, the alarms | mini-app-polis/infra |
-| The function's code | this repo, deployed by CI on each release (`deploy` in `.github/workflows/ci.yml`, the shared `lambda-deploy.yml`) |
+| The function's code | this repo, deployed by CI on each release (`.github/workflows/ci.yml`, the canonical pipeline from mini-app-polis/.github, in the `production` environment) |
 | Its secrets | SSM, read by `load_secrets` at each invocation |
 | Who enqueues | api-kaianolevine-com only: a `link` job when a source is composed (behind `flags.wcs.wiki_jobs_enabled`), and the follow-ons a job posts to `POST /v1/wcs/wiki/jobs` |
 
-The deploy job needs three repository variables, set from `terraform output
+The pipeline's deploy needs three repository variables, set from `terraform output
 cogs` in mini-app-polis/infra: `AWS_DEPLOY_ROLE_ARN`, `AWS_REGION` and
 `AWS_FUNCTION_NAME`. Its handler, architecture (arm64) and Python version must
 match the function's block in infra; the deploy refuses a function whose
 architecture differs.
 
-After the deploy, the `rebuild` job asks the API for one rebuild of every
+After a production deploy, the `rebuild` job asks the API for one rebuild of every
 page (`POST /v1/wcs/wiki/admin/jobs`, `rebuild_every_page`), since a release
 can change how pages are built without changing any state. It
 calls no model. It needs the repository secret `WIKI_CURATOR_DEPLOY_API_KEY`:
