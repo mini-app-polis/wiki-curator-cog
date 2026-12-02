@@ -1,3 +1,16 @@
+# [3.15.0](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.14.13...v3.15.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump miniapppolis-common-utils to 9.14.4 ([16d52c6](https://github.com/mini-app-polis/wiki-curator-cog/commit/16d52c67d871a9cef35f728a45763b74b0deef49))
+* **deps:** bump the minor-and-patch group with 4 updates ([5938a27](https://github.com/mini-app-polis/wiki-curator-cog/commit/5938a27332bc5a287f83fe6bfa6d2490c132327c))
+
+
+### Features
+
+* **ci:** call the canonical pipeline's pipeline.yml as a thin caller, deploying the Lambda in the production environment ([bc5f3b9](https://github.com/mini-app-polis/wiki-curator-cog/commit/bc5f3b99437e8114eb0e8f3d4bea207d99491967))
+
 ## [3.14.13](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.14.12...v3.14.13) (2026-11-23)
 
 
