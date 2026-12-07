@@ -1,3 +1,15 @@
+## [3.15.1](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.15.0...v3.15.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump miniapppolis-common-utils to 9.14.5 ([2b02640](https://github.com/mini-app-polis/wiki-curator-cog/commit/2b02640bc2d312fd8e178295ab82747a308ba9ea))
+* **deps:** bump miniapppolis-common-utils to 9.15.0 ([d8e72c6](https://github.com/mini-app-polis/wiki-curator-cog/commit/d8e72c6bd2d996857e1c3dfac81a288d1ffb6f2e))
+* **deps:** bump miniapppolis-common-utils to 9.16.1 ([05577ea](https://github.com/mini-app-polis/wiki-curator-cog/commit/05577ea201f812bb0f2ebe0dfb4780cdb5cb4e43))
+* **deps:** bump sentry-sdk from 2.75.0 to 3.0.1 in the majors group ([f5e321f](https://github.com/mini-app-polis/wiki-curator-cog/commit/f5e321fba85228686497193cb2d9933eb3735b79))
+* **deps:** bump the minor-and-patch group with 2 updates ([16a74f4](https://github.com/mini-app-polis/wiki-curator-cog/commit/16a74f41a82d40813f20f3e67aa5123f72a64756))
+* **deps:** patch vulnerable dependencies (filelock) ([d2a892d](https://github.com/mini-app-polis/wiki-curator-cog/commit/d2a892d8fd81bd3f49dd4f99f4746d1b9ff46873))
+
 # [3.15.0](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.14.13...v3.15.0) (2026-12-02)
 
 
