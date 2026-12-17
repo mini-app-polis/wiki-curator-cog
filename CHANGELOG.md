@@ -1,3 +1,16 @@
+# [3.16.0](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.15.6...v3.16.0) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** run the release check without the coverage floor ([f3e60a3](https://github.com/mini-app-polis/wiki-curator-cog/commit/f3e60a39967bf3600a62d23ee3b366976d5d67da))
+* **deps:** bump miniapppolis-common-utils to 9.25.1 ([9a21e06](https://github.com/mini-app-polis/wiki-curator-cog/commit/9a21e0656df0f0b434b394baa0208f0b94014117))
+
+
+### Features
+
+* **ci:** deploy to the development function and smoke-check it in a release check ([5dd5880](https://github.com/mini-app-polis/wiki-curator-cog/commit/5dd58802e3506bae422264393db88de7f4472ea0))
+
 ## [3.15.6](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.15.5...v3.15.6) (2026-12-16)
 
 
