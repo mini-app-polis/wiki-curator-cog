@@ -1,3 +1,10 @@
+## [3.16.1](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.16.0...v3.16.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump miniapppolis-common-utils to 9.26.0 ([ad027b3](https://github.com/mini-app-polis/wiki-curator-cog/commit/ad027b320c66bfef87973e6894e2e656091d6f75))
+
 # [3.16.0](https://github.com/mini-app-polis/wiki-curator-cog/compare/v3.15.6...v3.16.0) (2026-12-17)
 
 
